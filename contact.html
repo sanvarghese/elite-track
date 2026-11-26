@@ -4,8 +4,8 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>Elite Track - Holidays</title>
-    <meta name="description" content="">
+    <title>Elite Track - Contact & Booking</title>
+    <meta name="description" content="Contact Elite Track Holidays for bookings and inquiries.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="shortcut icon" type="image/x-icon" href="img/faviconn.png">
     <!-- Place favicon.ico in the root directory -->
@@ -74,13 +74,13 @@
                     <div class="col-xl-12 col-lg-12">
                         <div class="breadcrumb-wrap text-center">
                             <div class="breadcrumb-title">
-                                <h2>Contact Us</h2>
+                                <h2>Contact & Booking</h2>
                                 <div class="breadcrumb-wrap">
 
                                     <nav aria-label="breadcrumb">
                                         <ol class="breadcrumb">
                                             <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-                                            <li class="breadcrumb-item active" aria-current="page">Contact Us</li>
+                                            <li class="breadcrumb-item active" aria-current="page">Contact & Booking</li>
                                         </ol>
                                     </nav>
                                 </div>
@@ -92,33 +92,24 @@
             </div>
         </section>
         <!-- breadcrumb-area-end -->
+
+        <!-- contact-area -->
         <section id="contact" class="contact-area after-none contact-bg pt-120 pb-120 p-relative fix">
             <div class="container">
 
-                <div class="row justify-content-center align-items-center">
+                <div class="row justify-content-center align-items-start">
 
-                    <div class="col-lg-4 order-1">
-
+                    <!-- left info -->
+                    <div class="col-lg-4 order-1 mb-5 mb-lg-0">
                         <div class="contact-info">
-                            <!-- <div class="single-cta pb-30 mb-30 wow fadeInUp animated"
-                                data-animation="fadeInDown animated" data-delay=".2s">
-                                <div class="f-cta-icon">
-                                    <i class="far fa-map"></i>
-                                </div>
-                                <h5>Office Address</h5>
-                                <p>Lorem Ipsum is simply dummy
-                                    <br>
-                                    Lorem Ipsum is simply dummy
-                                </p>
-                            </div> -->
                             <div class="single-cta pb-30 mb-30 wow fadeInUp animated"
                                 data-animation="fadeInDown animated" data-delay=".2s">
                                 <div class="f-cta-icon">
                                     <i class="far fa-clock"></i>
                                 </div>
                                 <h5>Working Hours</h5>
-                                <p>Lorem Ipsum is simply dummy <br>
-                                    Saturday 15:30</p>
+                                <p>Mon – Sat: 9:00 AM – 7:00 PM<br>
+                                    Sunday: 10:00 AM – 4:00 PM</p>
                             </div>
                             <div class="single-cta wow fadeInUp animated" data-animation="fadeInDown animated"
                                 data-delay=".2s">
@@ -126,95 +117,101 @@
                                     <i class="far fa-envelope-open"></i>
                                 </div>
                                 <h5>Message Us</h5>
-                                <p> <a href="#">elite@gmail.com</a>
-                                    <!-- <br><a href="#">info@example.com</a> -->
+                                <p> <a href="mailto:elite@gmail.com">elite@gmail.com</a>
                                 </p>
+                            </div>
+                            <div class="single-cta mt-30 wow fadeInUp animated" data-animation="fadeInDown animated"
+                                data-delay=".4s">
+                                <div class="f-cta-icon">
+                                    <i class="fab fa-whatsapp"></i>
+                                </div>
+                                <h5>WhatsApp Booking</h5>
+                                <p>Fill the form &amp; send directly via WhatsApp — quick &amp; easy.</p>
                             </div>
                         </div>
                     </div>
 
+                    <!-- booking form -->
                     <div class="col-lg-8 order-2">
-                        <div class="contact-bg02">
-                            <div class="section-title center-align mb-40 text-center wow fadeInDown animated"
-                                data-animation="fadeInDown" data-delay=".4s">
-                                <h2>
-                                    Get In Touch
-                                </h2>
+                        <div class="booking-form-wrapper wow fadeInUp animated" data-animation="fadeInUp" data-delay=".3s">
+                            <div class="section-title center-align mb-30 text-center">
+                                <h2 style="font-size:28px;">Book / Enquire</h2>
+                                <p class="mt-2" style="color:#666;">Fill in the details below and we'll connect on WhatsApp.</p>
                             </div>
 
-                            <form action="https://htmldemo.zcubethemes.com/dahotel/mail.php" method="post"
-                                class="contact-form mt-30">
+                            <!-- UNIVERSAL BOOKING FORM – WhatsApp message generator -->
+                            <form id="whatsappBookingForm" onsubmit="return false;" novalidate>
                                 <div class="row">
 
-                                    <!-- First Name -->
-                                    <div class="col-lg-6 col-md-6">
-                                        <div class="contact-field p-relative c-name mb-20">
-                                            <input type="text" id="firstn" name="firstn" placeholder="First Name"
-                                                required>
+                                    <!-- Name -->
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="wa_name">Full Name <span class="required-star">*</span></label>
+                                            <input type="text" class="form-control" id="wa_name" name="wa_name"
+                                                placeholder="Your full name" required>
                                         </div>
                                     </div>
 
                                     <!-- Email -->
-                                    <div class="col-lg-6 col-md-6">
-                                        <div class="contact-field p-relative c-subject mb-20">
-                                            <input type="text" id="email" name="email" placeholder="Email" required>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="wa_email">Email <span class="required-star">*</span></label>
+                                            <input type="email" class="form-control" id="wa_email" name="wa_email"
+                                                placeholder="you@example.com" required>
                                         </div>
                                     </div>
 
                                     <!-- Phone -->
-                                    <div class="col-lg-6 col-md-6">
-                                        <div class="contact-field p-relative c-subject mb-20">
-                                            <input type="text" id="phone" name="phone" placeholder="Phone No." required>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="wa_phone">Phone Number <span class="required-star">*</span></label>
+                                            <input type="tel" class="form-control" id="wa_phone" name="wa_phone"
+                                                placeholder="+91 98765 43210" required>
                                         </div>
                                     </div>
 
-                                    <!-- Subject -->
-                                    <div class="col-lg-6 col-md-6">
-                                        <div class="contact-field p-relative c-subject mb-20">
-                                            <input type="text" id="subject" name="subject" placeholder="Subject">
-                                        </div>
-                                    </div>
-
-                                    <!-- Category (NEW) -->
-                                    <div class="col-lg-6 col-md-6">
-                                        <div class="contact-field p-relative c-subject mb-20">
-                                            <select id="category" name="category" class="form-control" required>
-                                                <option value="" disabled selected>Select Category</option>
-                                                <option value="hotel">Hotel</option>
-                                                <option value="resort">Resort</option>
-                                                <option value="tour">Tour</option>
-                                                <option value="event">Event</option>
-                                                <option value="wedding">Wedding</option>
-                                                <option value="corporate">Corporate</option>
+                                    <!-- Service -->
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="wa_service">Choose Service <span class="required-star">*</span></label>
+                                            <select class="form-control" id="wa_service" name="wa_service" required>
+                                                <option value="" disabled selected>Select service</option>
+                                                <option value="Package">Package</option>
+                                                <option value="Room/Stay">Room / Stay</option>
+                                                <option value="Cab">Cab</option>
                                             </select>
                                         </div>
                                     </div>
 
-                                    <!-- Packages (NEW) -->
-                                    <div class="col-lg-6 col-md-6">
-                                        <div class="contact-field p-relative c-subject mb-20">
-                                            <select id="packages" name="packages" class="form-control" required>
-                                                <option value="" disabled selected>Select Package</option>
-                                                <option value="basic">Basic Package</option>
-                                                <option value="standard">Standard Package</option>
-                                                <option value="premium">Premium Package</option>
-                                                <option value="luxury">Luxury Package</option>
-                                                <option value="custom">Custom Package</option>
-                                            </select>
+                                    <!-- Date -->
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="wa_date">Date <span class="required-star">*</span></label>
+                                            <input type="date" class="form-control" id="wa_date" name="wa_date" required>
+                                            <div class="field-error" id="wa_date_error">Please select today or a future date.</div>
                                         </div>
                                     </div>
 
                                     <!-- Message -->
-                                    <div class="col-lg-12">
-                                        <div class="contact-field p-relative c-message mb-30">
-                                            <textarea name="message" id="message" cols="30" rows="10"
-                                                placeholder="Write comments"></textarea>
-                                        </div>
-                                        <div class="slider-btn">
-                                            <button class="btn ss-btn" data-animation="fadeInRight"
-                                                data-delay=".8s"><span>Submit Now</span></button>
+                                    <div class="col-12">
+                                        <div class="form-group">
+                                            <label for="wa_message">Message / Special Requests</label>
+                                            <textarea class="form-control" id="wa_message" name="wa_message"
+                                                placeholder="Any additional details (number of guests, preferences, etc.)"></textarea>
                                         </div>
                                     </div>
+
+                                    <!-- Submit -->
+                                    <div class="col-12 text-center mt-2">
+                                        <button type="submit" id="waSubmitBtn" class="btn-wa">
+                                            <i class="fab fa-whatsapp"></i> Send on WhatsApp
+                                        </button>
+                                        <p class="form-note mt-3">
+                                            <i class="fas fa-lock" style="font-size:12px;"></i>
+                                            Your details will open in WhatsApp — we never store your data.
+                                        </p>
+                                    </div>
+
                                 </div>
                             </form>
                         </div>
@@ -225,6 +222,7 @@
         <!-- contact-area-end -->
     </main>
     <!-- main-area-end -->
+
     <!-- footer -->
     <footer class="footer-bg footer-p" style="background-color: #2C4549;">
         <div class="footer-top  pt-120 pb-30">
@@ -241,15 +239,6 @@
                                     is simply dummy text of the printing and typesetting industry.</p>
 
                             </div>
-                            <!-- <div class="f-widget-title">
-                                    <h2>Contact</h2>
-                                </div>
-                                <div class="footer-link">
-                                    <ul>                                        
-                                        <li><a href="about.html"> Careers</a></li>
-                                        <li><a href="#"> Mon- Sat: 9am to 6pm </a></li>                                       
-                                    </ul>
-                                </div> -->
                         </div>
                     </div>
                     <div class="col-xl-2 col-lg-2 col-sm-6">
@@ -296,20 +285,6 @@
                             </div>
                         </div>
                     </div>
-                    <!-- <div class="col-xl-2 col-lg-2 col-sm-6">
-                            <div class="footer-widget mb-30">
-                                <div class="f-widget-title">
-                                    <h2>Downloads</h2>
-                                </div>
-                                <div class="footer-link">
-                                    <ul>                                        
-                                        <li><a href="#"><img src="img/icon/gplay-btn.png" alt="img"></a></li>
-                                        <li><a href="#"> <img src="img/icon/app-strore-btn.png" alt="img"></a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div> -->
-
                 </div>
             </div>
         </div>
@@ -320,16 +295,13 @@
                         <div class="footer-social">
                             <a href="#"><i class="fab fa-facebook-f"></i></a>
                             <a href="#"><i class="fab fa-instagram"></i></a>
-                            <!-- <a href="#"><i class="fa-brands fa-x-twitter"></i></a> -->
                             <a href="#"><i class="fab fa-youtube"></i></a>
-                            <!-- <a href="#"><i class="fab fa-linkedin"></i></a> -->
                         </div>
                     </div>
                     <div class="col-lg-6 col-md-8 text-right text-xl-right">
                         <ul>
                             <li><a href="#">Privacy Policy</a></li>
                             <li><a href="#">Terms Of Service</a></li>
-                            <!-- <li><a href="#">Legal</a></li> -->
                         </ul>
                     </div>
                 </div>
@@ -345,6 +317,7 @@
 
     </footer>
     <!-- footer-end -->
+
     <!-- JS here -->
     <script src="js/vendor/modernizr-3.5.0.min.js"></script>
     <script src="js/vendor/jquery.min.js"></script>
@@ -365,6 +338,9 @@
     <script src="js/jquery.magnific-popup.min.js"></script>
     <script src="js/element-in-view.js"></script>
     <script src="js/main.js"></script>
+
+    <!-- External WhatsApp Booking Script -->
+    <script src="js/contact-booking.js"></script>
 </body>
 
 </html>
