@@ -22,6 +22,7 @@
     <link rel="stylesheet" href="css/default.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/popup-fix.css">
 </head>
 
 <body>
@@ -86,7 +87,7 @@
                     <div class="col-xl-12 col-lg-12">
                         <div class="breadcrumb-wrap text-center">
                             <div class="breadcrumb-title">
-                                <h2>Our Rooms</h2>
+                                <h2>Our Stays</h2>
                                 <div class="breadcrumb-wrap">
 
                                     <nav aria-label="breadcrumb">
@@ -105,43 +106,39 @@
         </section>
         <!-- breadcrumb-area-end -->
         <!-- room-area-->
+        <!-- room-area -->
         <section id="services" class="services-area pt-120 pb-90">
-
             <div class="container">
                 <div class="row text-center mb-40">
                     <div class="col-lg-8 offset-lg-2">
                         <div class="section-title">
-                            <h2>Explore Our Rooms</h2>
+                            <h2>Find Your Perfect Stay</h2>
                             <p>Lorem Ipsum is simply dummy text.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="row">
+
+                    <!-- ========== ROOM 1 ========== -->
                     <div class="col-xl-4 col-md-6">
                         <div class="single-services ser-m mb-30">
-                            <div class="services-thumb">
-                                <a class="gallery-link popup-image" href="img/gallery/protfolio-img01.png"
-                                    title="Classic Balcony Room - 1">
-                                    <img src="img/gallery/protfolio-img01.png" alt="img">
-                                    <!-- New hover overlay + icon -->
-                                    <div class="services-overlay">
-                                        <span class="services-view-icon">
-                                            <i class="fas fa-search-plus"></i>
-                                        </span>
-                                    </div>
-                                </a>
-                                <!-- Hidden extra images for the same room -->
-                                <a class="popup-image" href="img/gallery/protfolio-img03.png"
-                                    title="Classic Balcony Room - 2" style="display:none;"></a>
-                                <a class="popup-image" href="img/gallery/protfolio-img04.png"
-                                    title="Classic Balcony Room - 3" style="display:none;"></a>
+                            <div class="services-thumb room-gallery-trigger" data-room="Classic Balcony Room"
+                                data-images='[
+                            "img/gallery/stays/classic-balcony.jpeg"
+                         ]'>
+                                <img src="img/gallery/stays/classic-balcony.jpeg" alt="Classic Balcony Room">
+                                <div class="services-overlay">
+                                    <span class="services-view-icon">
+                                        <i class="fas fa-search-plus"></i>
+                                    </span>
+                                </div>
                             </div>
+
                             <div class="services-content text-center">
                                 <h4><a href="#">Classic Balcony Room</a></h4>
                                 <p>Lorem Ipsum is simply dummy text of the printing and typesetting. towns specifically
-                                    for the food. Use your insider.
-                                </p>
+                                    for the food. Use your insider.</p>
                                 <div class="icon">
                                     <ul>
                                         <li><img src="img/icon/sve-icon1.png" alt="img"></li>
@@ -165,29 +162,27 @@
                             </div>
                         </div>
                     </div>
+                    <!-- ========== ROOM 2 (example) ========== -->
                     <div class="col-xl-4 col-md-6">
                         <div class="single-services ser-m mb-30">
-                            <div class="services-thumb">
-                                <a class="gallery-link popup-image" href="img/gallery/protfolio-img02.png"
-                                    title="Classic Balcony Room - 1">
-                                    <img src="img/gallery/protfolio-img02.png" alt="img">
-                                    <div class="services-overlay">
-                                        <span class="services-view-icon">
-                                            <i class="fas fa-search-plus"></i>
-                                        </span>
-                                    </div>
-                                </a>
-                                <!-- Hidden extra images for the same room -->
-                                <a class="popup-image" href="img/gallery/protfolio-img05.png"
-                                    title="Classic Balcony Room - 2" style="display:none;"></a>
-                                <a class="popup-image" href="img/gallery/protfolio-img06.png"
-                                    title="Classic Balcony Room - 3" style="display:none;"></a>
+                            <div class="services-thumb room-gallery-trigger" data-room="Premium Mountain View Room"
+                                data-images='[
+                            "img/gallery/stays/premium-mountain1.jpg",
+                            "img/gallery/stays/premium-mountain2.jpg",
+                            "img/gallery/stays/premium-mountain4.jpg",
+                            "img/gallery/stays/premium-mountain3.jpg"
+                         ]'>
+                                <img src="img/gallery/stays/premium-mountain1.jpg" alt="Premium Mountain View Room">
+                                <div class="services-overlay">
+                                    <span class="services-view-icon">
+                                        <i class="fas fa-search-plus"></i>
+                                    </span>
+                                </div>
                             </div>
+
                             <div class="services-content text-center">
-                                <h4><a href="#">Superior Double Room</a></h4>
-                                <p>Lorem Ipsum is simply dummy text of the printing and typesetting. towns specifically
-                                    for the food. Use your insider.
-                                </p>
+                                <h4><a href="#">Premium Mountain View Room</a></h4>
+                                <p>Lorem Ipsum is simply dummy text of the printing and typesetting.</p>
                                 <div class="icon">
                                     <ul>
                                         <li><img src="img/icon/sve-icon1.png" alt="img"></li>
@@ -203,7 +198,7 @@
                                         <li>₹400/Night</li>
                                         <li>
                                             <a href="#bookStayModal" class="book-stay-btn" data-bs-toggle="modal"
-                                                data-bs-target="#bookStayModal" data-stay="Superior Double Room"
+                                                data-bs-target="#bookStayModal" data-stay="Premium Mountain View Room"
                                                 data-price="₹400 / Night">Book Now</a>
                                         </li>
                                     </ul>
@@ -211,29 +206,28 @@
                             </div>
                         </div>
                     </div>
+
+                    <!-- ========== ROOM 3 ========== -->
                     <div class="col-xl-4 col-md-6">
                         <div class="single-services ser-m mb-30">
-                            <div class="services-thumb">
-                                <a class="gallery-link popup-image" href="img/gallery/protfolio-img07.png"
-                                    title="Classic Balcony Room - 1">
-                                    <img src="img/gallery/protfolio-img01.png" alt="img">
-                                    <div class="services-overlay">
-                                        <span class="services-view-icon">
-                                            <i class="fas fa-search-plus"></i>
-                                        </span>
-                                    </div>
-                                </a>
-                                <!-- Hidden extra images for the same room -->
-                                <a class="popup-image" href="img/gallery/protfolio-img08.png"
-                                    title="Classic Balcony Room - 2" style="display:none;"></a>
-                                <a class="popup-image" href="img/gallery/protfolio-img09.png"
-                                    title="Classic Balcony Room - 3" style="display:none;"></a>
+                            <div class="services-thumb room-gallery-trigger" data-room="Romantic Honeymoon Suite"
+                                data-images='[
+                            "img/gallery/stays/honey-moon2.jpg",
+                            "img/gallery/stays/honey-moon3.jpg",
+                            "img/gallery/stays/honey-moon4.jpg"
+                         ]'>
+                                <img src="img/gallery/stays/honey-moon2.jpg" alt="Romantic Honeymoon Suite">
+                                <div class="services-overlay">
+                                    <span class="services-view-icon">
+                                        <i class="fas fa-search-plus"></i>
+                                    </span>
+                                </div>
                             </div>
+
                             <div class="services-content text-center">
-                                <h4><a href="#">Super Balcony Double Room</a></h4>
+                                <h4><a href="#">Romantic Honeymoon Suite</a></h4>
                                 <p>Lorem Ipsum is simply dummy text of the printing and typesetting. towns specifically
-                                    for the food. Use your insider
-                                </p>
+                                    for the food. Use your insider.</p>
                                 <div class="icon">
                                     <ul>
                                         <li><img src="img/icon/sve-icon1.png" alt="img"></li>
@@ -246,11 +240,146 @@
                                 </div>
                                 <div class="day-book">
                                     <ul>
-                                        <li>₹100/Night</li>
+                                        <li>₹13000</li>
                                         <li>
                                             <a href="#bookStayModal" class="book-stay-btn" data-bs-toggle="modal"
-                                                data-bs-target="#bookStayModal" data-stay="Super Balcony Double Room"
-                                                data-price="₹100 / Night">Book Now</a>
+                                                data-bs-target="#bookStayModal" data-stay="Romantic Honeymoon Suite"
+                                                data-price="₹600 / Night">Book Now</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- ========== ROOM 4 (example) ========== -->
+                    <div class="col-xl-4 col-md-6">
+                        <div class="single-services ser-m mb-30">
+                             <div class="services-thumb room-gallery-trigger" data-room="Family Comfort Suite"
+                                data-images='[
+                            "img/gallery/stays/family-comfort1.jpeg",
+                            "img/gallery/stays/family-comfort2.jpeg",
+                            "img/gallery/stays/family-comfort3.jpeg",
+                            "img/gallery/stays/family-comfort4.jpeg",
+                            "img/gallery/stays/family-comfort5.jpeg"
+                         ]'>
+                                <img src="img/gallery/stays/family-comfort1.jpeg" alt="Family Comfort Suite">
+                                <div class="services-overlay">
+                                    <span class="services-view-icon">
+                                        <i class="fas fa-search-plus"></i>
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="services-content text-center">
+                                <h4><a href="#">Family Comfort Suite</a></h4>
+                                <p>Lorem Ipsum is simply dummy text of the printing and typesetting.</p>
+                                <div class="icon">
+                                    <ul>
+                                        <li><img src="img/icon/sve-icon1.png" alt="img"></li>
+                                        <li><img src="img/icon/sve-icon2.png" alt="img"></li>
+                                        <li><img src="img/icon/sve-icon3.png" alt="img"></li>
+                                        <li><img src="img/icon/sve-icon4.png" alt="img"></li>
+                                        <li><img src="img/icon/sve-icon5.png" alt="img"></li>
+                                        <li><img src="img/icon/sve-icon6.png" alt="img"></li>
+                                    </ul>
+                                </div>
+                                <div class="day-book">
+                                    <ul>
+                                        <li>₹5000</li>
+                                        <li>
+                                            <a href="#bookStayModal" class="book-stay-btn" data-bs-toggle="modal"
+                                                data-bs-target="#bookStayModal" data-stay="Family Comfort Suite"
+                                                data-price="₹400 / Night">Book Now</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ========== ROOM 5 ========== -->
+                    <div class="col-xl-4 col-md-6">
+                        <div class="single-services ser-m mb-30">
+                            <div class="services-thumb room-gallery-trigger" data-room="Private Pool Villa"
+                                data-images='[
+                            "img/gallery/stays/pool-1.jpeg",
+                            "img/gallery/stays/pool-2.jpeg",
+                            "img/gallery/stays/pool-3.jpeg",
+                            "img/gallery/stays/pool-4.jpeg"
+                         ]'>
+                                <img src="img/gallery/stays/pool-1.jpeg" alt="Private Pool Villa">
+                                <div class="services-overlay">
+                                    <span class="services-view-icon">
+                                        <i class="fas fa-search-plus"></i>
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="services-content text-center">
+                                <h4><a href="#">Private Pool Villa</a></h4>
+                                <p>Lorem Ipsum is simply dummy text of the printing and typesetting. towns specifically
+                                    for the food. Use your insider.</p>
+                                <div class="icon">
+                                    <ul>
+                                        <li><img src="img/icon/sve-icon1.png" alt="img"></li>
+                                        <li><img src="img/icon/sve-icon2.png" alt="img"></li>
+                                        <li><img src="img/icon/sve-icon3.png" alt="img"></li>
+                                        <li><img src="img/icon/sve-icon4.png" alt="img"></li>
+                                        <li><img src="img/icon/sve-icon5.png" alt="img"></li>
+                                        <li><img src="img/icon/sve-icon6.png" alt="img"></li>
+                                    </ul>
+                                </div>
+                                <div class="day-book">
+                                    <ul>
+                                        <li>₹7500</li>
+                                        <li>
+                                            <a href="#bookStayModal" class="book-stay-btn" data-bs-toggle="modal"
+                                                data-bs-target="#bookStayModal" data-stay="Private Pool Villa"
+                                                data-price="₹600 / Night">Book Now</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- ========== ROOM 6 (example) ========== -->
+                    <div class="col-xl-4 col-md-6">
+                        <div class="single-services ser-m mb-30">
+                            <div class="services-thumb room-gallery-trigger" data-room="Nature Retreat Cottage"
+                                data-images='[
+                            "img/gallery/stays/nature-retreat1.jpg",
+                            "img/gallery/stays/nature-retreat2.jpg",
+                            "img/gallery/stays/nature-retreat3.jpg",
+                            "img/gallery/stays/nature-retreat4.jpg"
+                         ]'>
+                                <img src="img/gallery/stays/nature-retreat1.jpg" alt="Nature Retreat Cottage">
+                                <div class="services-overlay">
+                                    <span class="services-view-icon">
+                                        <i class="fas fa-search-plus"></i>
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="services-content text-center">
+                                <h4><a href="#">Nature Retreat Cottage</a></h4>
+                                <p>Lorem Ipsum is simply dummy text of the printing and typesetting.</p>
+                                <div class="icon">
+                                    <ul>
+                                        <li><img src="img/icon/sve-icon1.png" alt="img"></li>
+                                        <li><img src="img/icon/sve-icon2.png" alt="img"></li>
+                                        <li><img src="img/icon/sve-icon3.png" alt="img"></li>
+                                        <li><img src="img/icon/sve-icon4.png" alt="img"></li>
+                                        <li><img src="img/icon/sve-icon5.png" alt="img"></li>
+                                        <li><img src="img/icon/sve-icon6.png" alt="img"></li>
+                                    </ul>
+                                </div>
+                                <div class="day-book">
+                                    <ul>
+                                        <li>₹7500</li>
+                                        <li>
+                                            <a href="#bookStayModal" class="book-stay-btn" data-bs-toggle="modal"
+                                                data-bs-target="#bookStayModal" data-stay="Nature Retreat Cottage"
+                                                data-price="₹₹7500">Book Now</a>
                                         </li>
                                     </ul>
                                 </div>
@@ -260,6 +389,7 @@
                 </div>
             </div>
         </section>
+
         <!-- room-area-end -->
         <!-- booking-area -->
         <!-- <section class="booking pb-120 p-relative fix">
@@ -582,7 +712,7 @@
                 <div class="modal-footer customise-modal-footer">
                     <button type="button" class="pkg-btn pkg-btn-ghost" data-bs-dismiss="modal">Cancel</button>
                     <button type="submit" form="bookStayForm" class="pkg-btn pkg-btn-primary">
-                        <i class="fab fa-whatsapp mr-2"></i> Send on WhatsApp
+                        <i class="fab fa-whatsapp mr-6"></i> Send on WhatsApp
                     </button>
                 </div>
 
@@ -590,6 +720,26 @@
         </div>
     </div>
     <!-- ============ STAY BOOKING MODAL END ============ -->
+
+    <!-- =========================================================
+     ROOM GALLERY MODAL
+     ========================================================= -->
+    <div class="modal fade place-modal" id="roomGalleryModal" tabindex="-1" aria-labelledby="roomGalleryModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="roomGalleryModalLabel">Room Gallery</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <div class="room-slider" id="roomSlider">
+                        <!-- slides injected by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- footer -->
     <footer class="footer-bg footer-p" style="background-color: #2C4549;">
@@ -684,8 +834,10 @@
                 <div class="row align-items-center c-mid">
                     <div class="col-lg-6 col-md-4">
                         <div class="footer-social">
-                            <a href="#"><i class="fab fa-facebook-f"></i></a>
-                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.facebook.com/elitetrackholidays/" title="Facebook"><i
+                                    class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/elitetrackholidays/?hl=en"><i
+                                    class="fab fa-instagram"></i></a>
                             <!-- <a href="#"><i class="fa-brands fa-x-twitter"></i></a> -->
                             <a href="#"><i class="fab fa-youtube"></i></a>
                             <!-- <a href="#"><i class="fab fa-linkedin"></i></a> -->
@@ -1037,7 +1189,7 @@
                 <div class="modal-footer customise-modal-footer">
                     <button type="button" class="pkg-btn pkg-btn-ghost" data-bs-dismiss="modal">Cancel</button>
                     <button type="submit" form="universalBookingForm" class="pkg-btn pkg-btn-primary">
-                        <i class="fab fa-whatsapp mr-2"></i> Send on WhatsApp
+                        <i class="fab fa-whatsapp mr-6"></i> Send on WhatsApp
                     </button>
                 </div>
 
@@ -1047,28 +1199,18 @@
     <!-- ============ UNIVERSAL BOOKING MODAL END ============ -->
 
     <!-- JS here -->
-    <script src="js/vendor/modernizr-3.5.0.min.js"></script>
     <script src="js/vendor/jquery.min.js"></script>
     <script src="js/popper.min.js"></script>
     <script src="js/bootstrap.min.js"></script>
     <script src="js/slick.min.js"></script>
-    <script src="js/ajax-form.js"></script>
-    <script src="js/paroller.js"></script>
     <script src="js/wow.min.js"></script>
-    <script src="js/book-stay.js"></script>
-    <script src="js/js_isotope.pkgd.min.js"></script>
-    <script src="js/imagesloaded.min.js"></script>
-    <script src="js/parallax.min.js"></script>
-    <script src="js/jquery.waypoints.min.js"></script>
-    <script src="js/jquery.counterup.min.js"></script>
     <script src="js/jquery.scrollUp.min.js"></script>
     <script src="js/jquery.meanmenu.min.js"></script>
-    <script src="js/parallax-scroll.js"></script>
-    <script src="js/jquery.magnific-popup.min.js"></script>
-    <script src="js/element-in-view.js"></script>
     <script src="js/main.js"></script>
-
+    <!-- External WhatsApp Booking Script -->
+    <script src="js/book-stay.js"></script>
     <script src="js/universal-booking.js"></script>
+    <script src="js/room-gallery.js"></script>
 
 </body>
 

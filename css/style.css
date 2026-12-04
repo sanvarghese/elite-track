@@ -16144,3 +16144,109 @@ textarea.cf-input { resize: vertical; }
                 padding: 25px 18px;
             }
         }
+
+/* =========================================================
+   ROOM GALLERY — Natural Image Size (no fixed height)
+   ========================================================= */
+
+.room-gallery-trigger {
+    cursor: pointer;
+    position: relative;
+}
+
+.room-gallery-trigger .services-overlay {
+    pointer-events: none;
+}
+
+/* Slider container */
+#roomSlider {
+    background: #111;
+}
+
+/* Each slide – let image decide the size */
+#roomSlider .slide-item {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    background: #111;
+    min-height: 200px;          /* just a small fallback */
+}
+
+/* Image itself – natural size, never stretched */
+#roomSlider .slide-item img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    object-fit: contain;        /* important */
+}
+
+/* Slick arrows */
+#roomSlider .slick-prev,
+#roomSlider .slick-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255, 255, 255, 0.9);
+    color: #222;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+#roomSlider .slick-prev { left: 16px; }
+#roomSlider .slick-next { right: 16px; }
+
+#roomSlider .slick-prev:hover,
+#roomSlider .slick-next:hover {
+    background: #fff;
+    transform: translateY(-50%) scale(1.08);
+}
+
+/* Dots */
+#roomSlider .slick-dots {
+    position: absolute;
+    bottom: 18px;
+    left: 0;
+    right: 0;
+    display: flex !important;
+    justify-content: center;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    z-index: 5;
+}
+
+#roomSlider .slick-dots li button {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255, 255, 255, 0.5);
+    text-indent: -9999px;
+    cursor: pointer;
+    padding: 0;
+}
+
+#roomSlider .slick-dots li.slick-active button {
+    background: #fff;
+}
+
+/* Modal body should not force height */
+#roomGalleryModal .modal-body {
+    padding: 0;
+    background: #111;
+}
+
+/* Optional: limit maximum width on very large screens so it doesn't become too wide */
+@media (min-width: 1400px) {
+    #roomGalleryModal .modal-dialog {
+        max-width: 1100px;
+    }
+}

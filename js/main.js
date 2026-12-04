@@ -532,13 +532,7 @@
 		time: 1000
 	});
 
-	/* magnificPopup img view */
-	$('.popup-image').magnificPopup({
-		type: 'image',
-		gallery: {
-			enabled: true
-		}
-	});
+	// js/main.js
 
 	/* magnificPopup video view */
 	$('.popup-video').magnificPopup({
@@ -560,25 +554,6 @@
 	parallaxMouse();
 
 	// service active
-	/* magnificPopup img view – separate gallery for each service card */
-	$('.services-thumb').each(function () {
-		$(this).magnificPopup({
-			delegate: 'a.popup-image',   // only links inside this card
-			type: 'image',
-			gallery: {
-				enabled: true,
-				navigateByImgClick: true,
-				preload: [0, 1]
-			},
-			image: {
-				titleSrc: 'title'   // optional – shows title if you add title attribute
-			}
-		});
-	});
-	// service active
-	// $('.s-link').on('mouseenter', function () {
-	// 	$(this).addClass('active').parent().siblings().find('.s-link').removeClass('active');
-	// })
 
 	// scrollToTop
 	$.scrollUp({
