@@ -360,7 +360,8 @@
             </div>
         </div>
         <!-- room-area / category-area -->
-        <section id="services" class="services-area category-area  pb-120 pt-120 fix p-relative">
+        <!-- room-area / category-area -->
+        <section id="services" class="services-area category-area pb-120 pt-120 fix p-relative">
             <div class="container">
                 <div class="row justify-content-center">
                     <div class="col-xl-9">
@@ -378,21 +379,24 @@
                 </div>
 
                 <div class="row services-active">
-                    <!-- Category Card 1 -->
+
+                    <!-- ========== ROOM 1: Luxury Rooms ========== -->
                     <div class="col-lg-4 col-md-6">
                         <div class="category-card mb-40 wow fadeInUp animated" data-animation="fadeInUp"
                             data-delay=".3s">
-                            <div class="category-thumb">
-                                <img src="img/bg/pr-img-01.jpg" alt="Luxury Rooms">
+                            <div class="category-thumb room-gallery-trigger" data-room="Classic Balcony Room"
+                                data-images='[
+                            "img/gallery/stays/classic-balcony.jpeg"
+                         ]'>
+                                <img src="img/gallery/stays/classic-balcony.jpeg" alt="Classic Balcony Room">
                                 <span class="category-tag">Popular</span>
                                 <div class="category-overlay">
-                                    <a href="stays.html" class="category-view"><i class="fal fa-expand"></i> Quick
-                                        View</a>
+                                    <span class="category-view"><i class="fal fa-expand"></i> Quick View</span>
                                 </div>
                             </div>
                             <div class="category-content">
                                 <div class="category-head">
-                                    <h3><a href="stays.html">Luxury Rooms</a></h3>
+                                    <h3><a href="stays.html">Classic Balcony Room</a></h3>
                                     <div class="category-price">
                                         <span>₹1400</span>
                                         <small>/ night</small>
@@ -411,21 +415,26 @@
                         </div>
                     </div>
 
-                    <!-- Category Card 2 -->
+                    <!-- ========== ROOM 2: Premium Rooms ========== -->
                     <div class="col-lg-4 col-md-6">
                         <div class="category-card mb-40 wow fadeInUp animated" data-animation="fadeInUp"
                             data-delay=".5s">
-                            <div class="category-thumb">
-                                <img src="img/bg/pr-img-02.jpg" alt="Deluxe Suites">
+                            <div class="category-thumb room-gallery-trigger" data-room="Premium Mountain View Room"
+                                data-images='[
+                            "img/gallery/stays/premium-mountain1.jpg",
+                            "img/gallery/stays/premium-mountain2.jpg",
+                            "img/gallery/stays/premium-mountain3.jpg",
+                            "img/gallery/stays/premium-mountain4.jpg"
+                         ]'>
+                                <img src="img/gallery/stays/premium-mountain1.jpg" alt="Premium Mountain View Room">
                                 <span class="category-tag hot">Best Value</span>
                                 <div class="category-overlay">
-                                    <a href="stays.html" class="category-view"><i class="fal fa-expand"></i> Quick
-                                        View</a>
+                                    <span class="category-view"><i class="fal fa-expand"></i> Quick View</span>
                                 </div>
                             </div>
                             <div class="category-content">
                                 <div class="category-head">
-                                    <h3><a href="stays.html">Premium Rooms</a></h3>
+                                    <h3><a href="stays.html">Premium Mountain View Room</a></h3>
                                     <div class="category-price">
                                         <span>₹1200</span>
                                         <small>/ night</small>
@@ -444,21 +453,25 @@
                         </div>
                     </div>
 
-                    <!-- Category Card 3 -->
+                    <!-- ========== ROOM 3: Budget Room ========== -->
                     <div class="col-lg-4 col-md-6">
                         <div class="category-card mb-40 wow fadeInUp animated" data-animation="fadeInUp"
                             data-delay=".7s">
-                            <div class="category-thumb">
-                                <img src="img/bg/pr-img-03.jpg" alt="Royal Penthouse">
+                            <div class="category-thumb room-gallery-trigger" data-room="Romantic Honeymoon Suite"
+                                data-images='[
+                            "img/gallery/stays/honey-moon1.jpg",
+                            "img/gallery/stays/honey-moon2.jpg",
+                            "img/gallery/stays/honey-moon3.jpg"
+                         ]'>
+                                <img src="img/gallery/stays/honey-moon1.jpg" alt="Romantic Honeymoon Suite">
                                 <span class="category-tag lux">Standard Rooms</span>
                                 <div class="category-overlay">
-                                    <a href="stays.html" class="category-view"><i class="fal fa-expand"></i> Quick
-                                        View</a>
+                                    <span class="category-view"><i class="fal fa-expand"></i> Quick View</span>
                                 </div>
                             </div>
                             <div class="category-content">
                                 <div class="category-head">
-                                    <h3><a href="stays.html">Budget Room</a></h3>
+                                    <h3><a href="stays.html">Romantic Honeymoon Suite</a></h3>
                                     <div class="category-price">
                                         <span>₹2000</span>
                                         <small>/ night</small>
@@ -476,21 +489,101 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Category Card 4 -->
+
+                    <!-- ========== ROOM 4: Standard Room ========== -->
                     <div class="col-lg-4 col-md-6">
                         <div class="category-card mb-40 wow fadeInUp animated" data-animation="fadeInUp"
                             data-delay=".7s">
-                            <div class="category-thumb">
-                                <img src="img/bg/pr-img-03.jpg" alt="Royal Penthouse">
+                            <div class="category-thumb room-gallery-trigger" data-room="Family Comfort Suite"
+                                data-images='[
+                            "img/gallery/stays/family-comfort1.jpeg",
+                            "img/gallery/stays/family-comfort2.jpeg",
+                            "img/gallery/stays/family-comfort3.jpeg"
+                         ]'>
+                                <img src="img/gallery/stays/family-comfort1.jpeg" alt="Family Comfort Suite">
                                 <span class="category-tag lux">Standard Rooms</span>
                                 <div class="category-overlay">
-                                    <a href="stays.html" class="category-view"><i class="fal fa-expand"></i> Quick
-                                        View</a>
+                                    <span class="category-view"><i class="fal fa-expand"></i> Quick View</span>
                                 </div>
                             </div>
                             <div class="category-content">
                                 <div class="category-head">
-                                    <h3><a href="stays.html">Standard Room</a></h3>
+                                    <h3><a href="stays.html">Family Comfort Suite</a></h3>
+                                    <div class="category-price">
+                                        <span>₹2000</span>
+                                        <small>/ night</small>
+                                    </div>
+                                </div>
+                                <ul class="category-features">
+                                    <li><i class="fas fa-check"></i> Lorem Ipsum is simply</li>
+                                    <li><i class="fas fa-check"></i> Lorem Ipsum is simply</li>
+                                    <li><i class="fas fa-check"></i> Lorem Ipsum is simply</li>
+                                    <li><i class="fas fa-check"></i> Lorem Ipsum is simply</li>
+                                </ul>
+                                <div class="category-btn">
+                                    <a href="stays.html" class="btn ss-btn">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ========== ROOM 4: Private Pool Villa ========== -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="category-card mb-40 wow fadeInUp animated" data-animation="fadeInUp"
+                            data-delay=".7s">
+                            <div class="category-thumb room-gallery-trigger" data-room="Private Pool Villa" data-images='[
+                              "img/gallery/stays/pool-1.jpeg",
+                            "img/gallery/stays/pool-2.jpeg",
+                            "img/gallery/stays/pool-3.jpeg",
+                            "img/gallery/stays/pool-4.jpeg"
+                         ]'>
+                                <img src="img/gallery/stays/pool-1.jpeg" alt="Private Pool Villa">
+                                <span class="category-tag lux">Standard Rooms</span>
+                                <div class="category-overlay">
+                                    <span class="category-view"><i class="fal fa-expand"></i> Quick View</span>
+                                </div>
+                            </div>
+                            <div class="category-content">
+                                <div class="category-head">
+                                    <h3><a href="stays.html">Private Pool Villa</a></h3>
+                                    <div class="category-price">
+                                        <span>₹2000</span>
+                                        <small>/ night</small>
+                                    </div>
+                                </div>
+                                <ul class="category-features">
+                                    <li><i class="fas fa-check"></i> Lorem Ipsum is simply</li>
+                                    <li><i class="fas fa-check"></i> Lorem Ipsum is simply</li>
+                                    <li><i class="fas fa-check"></i> Lorem Ipsum is simply</li>
+                                    <li><i class="fas fa-check"></i> Lorem Ipsum is simply</li>
+                                </ul>
+                                <div class="category-btn">
+                                    <a href="stays.html" class="btn ss-btn">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ========== ROOM 4: Nature Retreat Cottage Room ========== -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="category-card mb-40 wow fadeInUp animated" data-animation="fadeInUp"
+                            data-delay=".7s">
+                            <div class="category-thumb room-gallery-trigger" data-room="Nature Retreat Cottage"
+                                data-images='[
+                            "img/gallery/stays/nature-retreat1.jpg",
+                            "img/gallery/stays/nature-retreat2.jpg",
+                            "img/gallery/stays/nature-retreat3.jpg",
+                            "img/gallery/stays/nature-retreat4.jpg"
+                         ]'>
+                                <img src="img/gallery/stays/nature-retreat1.jpg" alt="Nature Retreat Cottage">
+                                <span class="category-tag lux">Standard Rooms</span>
+                                <div class="category-overlay">
+                                    <span class="category-view"><i class="fal fa-expand"></i> Quick View</span>
+                                </div>
+                            </div>
+                            <div class="category-content">
+                                <div class="category-head">
+                                    <h3><a href="stays.html">Nature Retreat Cottage</a></h3>
                                     <div class="category-price">
                                         <span>₹2000</span>
                                         <small>/ night</small>
@@ -512,6 +605,7 @@
                 </div>
             </div>
         </section>
+        <!-- room-area-end -->
         <!-- room-area-end -->
 
         <!-- room-area-->
@@ -1654,6 +1748,26 @@
     </div>
     <!-- ============ UNIVERSAL BOOKING MODAL END ============ -->
 
+    <!-- =========================================================
+     ROOM GALLERY MODAL (used by homepage + stays page)
+     ========================================================= -->
+    <div class="modal fade place-modal" id="roomGalleryModal" tabindex="-1" aria-labelledby="roomGalleryModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="roomGalleryModalLabel">Room Gallery</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <div class="room-slider" id="roomSlider">
+                        <!-- slides injected by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- JS here -->
     <!-- <script src="js/vendor/modernizr-3.5.0.min.js"></script> -->
     <script src="js/vendor/jquery.min.js"></script>
@@ -1668,6 +1782,8 @@
     <!-- External WhatsApp Booking Script -->
     <script src="js/universal-booking.js"></script>
     <script src="js/customise-package.js"></script>
+    <script src="js/room-gallery.js"></script>
+
 </body>
 
 </html>

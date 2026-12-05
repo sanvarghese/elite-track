@@ -17,7 +17,7 @@
 
     function init() {
         const form       = document.getElementById('bookStayForm');
-        const modalEl    = document.getElementById('bookStayModal');
+        const modalEl    = document.getElementById('bookStayModal');    
         const successBox = document.getElementById('bsSuccess');
 
         if (!form || !modalEl) return; // Section not on this page — exit silently
